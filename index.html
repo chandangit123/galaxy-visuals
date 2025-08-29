@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ultra 3D Galaxy — p5.js</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- p5 core + sound -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/addons/p5.sound.min.js"></script>
+    <script src="sketch.js"></script>
+    <style>
+      html,body { margin:0; padding:0; background:#000; overflow:hidden; }
+      .hud {
+        position: fixed; top: 12px; left: 12px; color: #cfd8dc; font: 12px/1.35 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 12px;
+        backdrop-filter: blur(6px);
+        user-select: none;
+      }
+      .hud b { color:#fff; }
+      .pill { display:inline-block; padding:2px 8px; border-radius:999px; background:rgba(255,255,255,0.08); margin-right:4px; }
+    </style>
+  </head>
+  <body>
+    <div class="hud">
+      <div><b>Ultra 3D Galaxy</b> · orbit with <span class="pill">drag</span> · zoom <span class="pill">wheel</span> · pan <span class="pill">SHIFT + drag</span></div>
+      <div>Modes: <span class="pill">B</span> black hole · <span class="pill">N</span> nebula on/off · <span class="pill">SPACE</span> supernova</div>
+      <div>Audio: <span class="pill">M</span> mic toggle · bass = expansion, treble = twinkle</div>
+      <div>Theme: <span class="pill">1</span> rainbow · <span class="pill">2</span> blue · <span class="pill">3</span> fire · <span class="pill">4</span> aurora</div>
+      <div>Particles: <span id="count">—</span> · FPS: <span id="fps">—</span></div>
+    </div>
+  </body>
+</html>
